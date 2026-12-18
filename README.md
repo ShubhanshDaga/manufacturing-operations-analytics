@@ -1,6 +1,6 @@
 # Manufacturing Operations & Quality Intelligence
 
-An original AI-assisted, Power BI-ready business intelligence portfolio project using **synthetic manufacturing shift data**. The deliverables include a filterable browser dashboard, an import-ready CSV and DAX measure definitions for building the equivalent report in Power BI Desktop. This is a learning project, not real company production data, and the prototype is HTML/JavaScript, not a native Power BI .pbix file.
+A Power BI-ready business intelligence portfolio project using **synthetic manufacturing shift data**. The deliverables include a filterable browser dashboard, an import-ready CSV and DAX measure definitions for building the equivalent report in Power BI Desktop. This is a learning project, not real company production data, and the prototype is HTML/JavaScript, not a native Power BI .pbix file.
 
 ## Business problem
 
