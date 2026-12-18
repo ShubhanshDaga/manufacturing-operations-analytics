@@ -1,0 +1,9 @@
+// Import shift_data.csv as Shifts, with date as Date.
+Planned Minutes = SUM(Shifts[planned_min])
+Downtime Minutes = SUM(Shifts[downtime_min])
+Downtime Hours = DIVIDE([Downtime Minutes], 60)
+Availability = DIVIDE([Planned Minutes] - [Downtime Minutes], [Planned Minutes])
+Units Produced = SUM(Shifts[units])
+Defects = SUM(Shifts[defects])
+Defect Rate = DIVIDE([Defects], [Units Produced])
+Shift Records = COUNTROWS(Shifts)
